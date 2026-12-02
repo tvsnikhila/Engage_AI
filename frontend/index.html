@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Engage AI Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Engage AI 🤖</h1>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div class="section">
+        <h3>User Profile</h3>
+
+        <input id="username" placeholder="Enter your name">
+
+        <button onclick="saveUser()">Login</button>
+
+        <p id="welcome"></p>
+    </div>
+
+    <!-- SMART MOOD PLANNER -->
+    <div class="section">
+
+        <h3>Smart Mood Planner</h3>
+
+        <select id="mood">
+            <option value="focused">🔥 Fully Focused</option>
+            <option value="tired">😴 Tired</option>
+            <option value="bored">😐 Bored</option>
+            <option value="lazy">🥱 Lazy</option>
+        </select>
+
+        <select id="exam">
+            <option value="yes">📚 Exams Near</option>
+            <option value="no">😌 No Exams</option>
+        </select>
+
+        <button onclick="smartSuggest()">Get Best Suggestion</button>
+
+        <div id="smartResult" style="margin-top:15px;"></div>
+
+    </div>
+
+    <!-- ADD TASK -->
+    <div class="section">
+
+        <h3>Add Task</h3>
+
+        <input id="taskTitle" placeholder="Enter task">
+
+        <select id="category">
+            <option value="study">📘 Study</option>
+            <option value="fun">🎮 Fun</option>
+            <option value="exercise">💪 Exercise</option>
+            <option value="placement">💼 Placement</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <!-- VOICE -->
+    <div class="section">
+
+        <h3>Voice Assistant</h3>
+
+        <button onclick="startVoice()">🎤 Speak Task</button>
+
+    </div>
+
+    <!-- TIMETABLE -->
+    <div class="section">
+
+        <h3>Today's Timetable</h3>
+
+        <button onclick="generateTimetable()">Generate</button>
+
+        <div id="timetable"></div>
+
+    </div>
+
+    <!-- CHECKLIST -->
+    <div class="section">
+
+        <h3>Checklist</h3>
+
+        <button onclick="loadTasks()">Load Tasks</button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <!-- CHATGPT MOOD COACH -->
+    <div class="section">
+
+        <h3>ChatGPT Mood Coach</h3>
+
+        <input id="chatInput" placeholder="Type how you feel...">
+
+        <button onclick="chatCoach()">Ask Coach</button>
+
+        <div id="chatBox">
+            <p>🤖 Hello. Tell me your mood, free time, exams or stress.</p>
+        </div>
+
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="section">
+
+        <h3>Daily Dashboard</h3>
+
+        <div id="tracker"></div>
+
+        <button onclick="updateTracker()">Refresh</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
